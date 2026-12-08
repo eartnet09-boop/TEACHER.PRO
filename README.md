@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Banco de dados](https://img.shields.io/badge/dados-SQLite-003B57?logo=sqlite&logoColor=white)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-lightgrey)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 O TEACHER.PRO é uma aplicação web local para brasileiros estudarem inglês. Combina exercícios de vocabulário, diálogos, conversação livre e análise de pronúncia; o progresso é mantido em um banco SQLite no próprio ambiente em que o servidor está executando.
 
@@ -288,8 +288,26 @@ python -m src.main check
 python -m src.main diagnose
 ```
 
-## Licença e créditos
+## Licença e contribuições
 
-Este projeto é proprietário. Todos os direitos reservados a Expedito Anderson Rufino. Uso, cópia, modificação ou distribuição requerem autorização prévia e por escrito, conforme [LICENSE](LICENSE). Dependências, modelos, marcas e serviços de terceiros permanecem sujeitos aos próprios termos.
+O **TEACHER.PRO** é um projeto Open Source distribuído sob a licença **Apache License 2.0**.
+
+Copyright © 2026 Expedito Anderson Rufino — Criador e desenvolvedor original.
+
+### Contribuições são muito bem-vindas!
+
+O desenvolvimento do TEACHER.PRO está aberto à colaboração da comunidade. Desenvolvedores, pesquisadores, educadores e entusiastas de tecnologia são convidados a participar de sua evolução.
+
+Toda contribuição é bem-vinda, incluindo correções de bugs, melhorias de desempenho, novas funcionalidades, integrações, testes, documentação e sugestões.
+
+Sinta-se à vontade para abrir Issues, compartilhar ideias e enviar Pull Requests. Estou aberto a contribuições, discussões e melhorias que possam tornar o projeto cada vez melhor.
+
+**Vamos construir e evoluir o TEACHER.PRO juntos!**
+
+**Licença:** [Apache License 2.0](LICENSE).
+
+**Criador original:** Expedito Anderson Rufino.
 
 O projeto integra tecnologias e modelos de OpenAI (Whisper), Microsoft (WavLM), Meta (Wav2Vec2), Alibaba (Qwen), Ollama, FastAPI e demais dependências listadas em `requirements.txt`.
+
+As dependências, modelos, marcas e serviços de terceiros permanecem sujeitos às respectivas licenças e condições de uso. `requirements.txt`.
